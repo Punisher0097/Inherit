@@ -1,0 +1,16 @@
+[toolchain]
+anchor_version = "0.31.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+inherit = "FL2zCJfao9QuCxXutgbgyJAdT3FgrUvHN3EsBe4rKHk7"
+
+[programs.devnet]
+inherit = "FL2zCJfao9QuCxXutgbgyJAdT3FgrUvHN3EsBe4rKHk7"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
