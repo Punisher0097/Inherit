@@ -294,7 +294,7 @@ export default function Landing() {
           </div>
           <footer className="foot">
             <span>INHERIT</span>
-            <span>Pre-release. Vaults in this preview are local simulations; no program is deployed yet.</span>
+            <span>Live on Solana devnet with test tokens. Not audited — mainnet opens only after an independent audit.</span>
             <nav>
               <Link href="/security">Security</Link>
               <Link href="/docs">Docs</Link>

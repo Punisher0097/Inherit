@@ -57,7 +57,7 @@ VaultTokens  ATA owned by the Vault PDA, one per mint`}</pre>
           <div><dt>update_policy / withdraw</dt><dd>Owner signs. Same window as check_in.</dd></div>
           <div><dt>claim</dt><dd>Beneficiary signs. Allowed once grace has ended; pays that beneficiary&rsquo;s share of each balance.</dd></div>
         </dl>
-        <p>The app&rsquo;s integration layer (<code>lib/program.ts</code>) refuses to build any of these transactions until a reviewed program address is configured.</p>
+        <p>Devnet program: <code>FL2zCJfao9QuCxXutgbgyJAdT3FgrUvHN3EsBe4rKHk7</code>. Source and tests: <a href="https://github.com/Punisher0097/Inherit">github.com/Punisher0097/Inherit</a>. Additional instruction: <code>close_vault</code> (owner, same window; withdraw tokens first). Claims are pro-rata against a snapshot taken at the first claim of each asset, so claim order never changes a share.</p>
       </section>
       <section className="doc-sec" id="letters">
         <h2>Letters</h2>

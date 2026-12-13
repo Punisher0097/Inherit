@@ -22,7 +22,7 @@ export function SiteShell({ children, eyebrow, title }: { children: React.ReactN
       <footer className="app-foot">
         <Link href="/">Home</Link>
         <Link href="/app">App</Link>
-        <span>Pre-release. No program is deployed yet; the app runs as a local simulation.</span>
+        <span>Pre-release · live on Solana devnet · not audited.</span>
       </footer>
     </div>
   );

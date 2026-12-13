@@ -9,7 +9,7 @@ export default function Security() {
       <section className="doc-sec">
         <h2>Current status</h2>
         <p>
-          INHERIT is pre-release. The on-chain program is <b>not deployed</b> and has <b>not been audited</b>. Everything in the app today is a local simulation that runs in your browser. It sends no transactions and holds no funds. We will publish the program address, source and every review report here before any real vault can be created.
+          INHERIT is pre-release. The program is deployed on <b>Solana devnet</b> only, at <code>FL2zCJfao9QuCxXutgbgyJAdT3FgrUvHN3EsBe4rKHk7</code>, and has <b>not been audited</b>. Devnet uses test tokens with no value. The source is public at <a href="https://github.com/Punisher0097/Inherit">github.com/Punisher0097/Inherit</a>. Mainnet stays closed until an independent review is complete; every report will be published here.
         </p>
       </section>
       <section className="doc-sec">
